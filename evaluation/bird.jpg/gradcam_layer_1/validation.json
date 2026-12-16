@@ -1,0 +1,53 @@
+{
+    "predicted_class": "jay",
+    "class_index": 17,
+    "total_patches": 196,
+    "masked_patches": 39,
+    "actual_mask_percentage": 19.897959183673468,
+    "random_seed": 42,
+    "random_trials": 5,
+    "baseline": {
+        "logit": 9.580236434936523,
+        "confidence": 92.4299418926239
+    },
+    "high_relevance_masking": {
+        "logit": 8.563788414001465,
+        "confidence": 77.73834466934204,
+        "logit_drop": 1.0164480209350586
+    },
+    "low_relevance_masking": {
+        "logit": 9.299365997314453,
+        "confidence": 90.22426009178162,
+        "logit_drop": 0.2808704376220703
+    },
+    "random_masking": {
+        "logit": 8.895871925354005,
+        "confidence": 78.32573771476746,
+        "logit_drop": 0.6843645095825188,
+        "individual_trials": [
+            {
+                "logit": 8.99767017364502,
+                "confidence": 83.94612073898315
+            },
+            {
+                "logit": 8.8349027633667,
+                "confidence": 76.29942893981934
+            },
+            {
+                "logit": 8.792457580566406,
+                "confidence": 65.15584588050842
+            },
+            {
+                "logit": 8.705613136291504,
+                "confidence": 80.7479739189148
+            },
+            {
+                "logit": 9.14871597290039,
+                "confidence": 85.47931909561157
+            }
+        ]
+    },
+    "informative_heatmap": true,
+    "faithfulness_supported": true,
+    "conclusion": "Perturbation results support the heatmap: high-relevance masking caused the largest target class logit decrease."
+}

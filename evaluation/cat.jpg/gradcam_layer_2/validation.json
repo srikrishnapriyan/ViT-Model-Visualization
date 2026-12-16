@@ -1,0 +1,53 @@
+{
+    "predicted_class": "tabby",
+    "class_index": 281,
+    "total_patches": 196,
+    "masked_patches": 39,
+    "actual_mask_percentage": 19.897959183673468,
+    "random_seed": 42,
+    "random_trials": 5,
+    "baseline": {
+        "logit": 8.165336608886719,
+        "confidence": 40.83792567253113
+    },
+    "high_relevance_masking": {
+        "logit": 7.5106353759765625,
+        "confidence": 28.282785415649414,
+        "logit_drop": 0.6547012329101562
+    },
+    "low_relevance_masking": {
+        "logit": 6.126253128051758,
+        "confidence": 6.781419366598129,
+        "logit_drop": 2.039083480834961
+    },
+    "random_masking": {
+        "logit": 7.647975730895996,
+        "confidence": 30.283937752246857,
+        "logit_drop": 0.5173608779907228,
+        "individual_trials": [
+            {
+                "logit": 7.869185447692871,
+                "confidence": 36.201950907707214
+            },
+            {
+                "logit": 7.539775848388672,
+                "confidence": 23.75093102455139
+            },
+            {
+                "logit": 7.620095729827881,
+                "confidence": 33.133137226104736
+            },
+            {
+                "logit": 7.811336040496826,
+                "confidence": 34.01128649711609
+            },
+            {
+                "logit": 7.3994855880737305,
+                "confidence": 24.322383105754852
+            }
+        ]
+    },
+    "informative_heatmap": true,
+    "faithfulness_supported": false,
+    "conclusion": "Perturbation results do not fully support the heatmap. Further analysis is required."
+}

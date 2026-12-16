@@ -1,0 +1,53 @@
+{
+    "predicted_class": "beach wagon",
+    "class_index": 436,
+    "total_patches": 196,
+    "masked_patches": 39,
+    "actual_mask_percentage": 19.897959183673468,
+    "random_seed": 42,
+    "random_trials": 5,
+    "baseline": {
+        "logit": 8.83780288696289,
+        "confidence": 66.22123718261719
+    },
+    "high_relevance_masking": {
+        "logit": 6.781801223754883,
+        "confidence": 26.656267046928406,
+        "logit_drop": 2.056001663208008
+    },
+    "low_relevance_masking": {
+        "logit": 6.074639797210693,
+        "confidence": 7.894895225763321,
+        "logit_drop": 2.7631630897521973
+    },
+    "random_masking": {
+        "logit": 7.6613593101501465,
+        "confidence": 40.32153159379959,
+        "logit_drop": 1.1764435768127441,
+        "individual_trials": [
+            {
+                "logit": 7.1454854011535645,
+                "confidence": 23.785893619060516
+            },
+            {
+                "logit": 7.997791290283203,
+                "confidence": 41.104474663734436
+            },
+            {
+                "logit": 7.858553886413574,
+                "confidence": 49.210125207901
+            },
+            {
+                "logit": 7.433870315551758,
+                "confidence": 29.655367136001587
+            },
+            {
+                "logit": 7.871095657348633,
+                "confidence": 57.851797342300415
+            }
+        ]
+    },
+    "informative_heatmap": true,
+    "faithfulness_supported": false,
+    "conclusion": "Perturbation results do not fully support the heatmap. Further analysis is required."
+}

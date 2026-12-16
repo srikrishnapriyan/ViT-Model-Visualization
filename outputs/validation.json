@@ -1,0 +1,53 @@
+{
+    "predicted_class": "German shepherd",
+    "class_index": 235,
+    "total_patches": 196,
+    "masked_patches": 39,
+    "actual_mask_percentage": 19.897959183673468,
+    "random_seed": 42,
+    "random_trials": 5,
+    "baseline": {
+        "logit": 9.342999458312988,
+        "confidence": 90.97127914428711
+    },
+    "high_relevance_masking": {
+        "logit": 8.029305458068848,
+        "confidence": 58.57999920845032,
+        "logit_drop": 1.3136940002441406
+    },
+    "low_relevance_masking": {
+        "logit": 9.35934066772461,
+        "confidence": 91.10012650489807,
+        "logit_drop": -0.016341209411621094
+    },
+    "random_masking": {
+        "logit": 8.860008239746094,
+        "confidence": 86.04674100875854,
+        "logit_drop": 0.48299121856689453,
+        "individual_trials": [
+            {
+                "logit": 8.525519371032715,
+                "confidence": 81.24679923057556
+            },
+            {
+                "logit": 9.128040313720703,
+                "confidence": 89.51324820518494
+            },
+            {
+                "logit": 8.840232849121094,
+                "confidence": 86.21565103530884
+            },
+            {
+                "logit": 8.996173858642578,
+                "confidence": 87.62345910072327
+            },
+            {
+                "logit": 8.810074806213379,
+                "confidence": 85.63454747200012
+            }
+        ]
+    },
+    "informative_heatmap": true,
+    "faithfulness_supported": true,
+    "conclusion": "Perturbation results support the heatmap: high-relevance masking caused the largest target class logit decrease."
+}

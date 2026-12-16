@@ -1,0 +1,236 @@
+{
+    "total_images": 4,
+    "total_experiments": 16,
+    "individual_results": [
+        {
+            "image": "bird.jpg",
+            "predicted_class": "jay",
+            "confidence": 92.4299418926239,
+            "method": "gradcam",
+            "layer": -1,
+            "method_name": "Grad-CAM Block 12",
+            "high_drop": 1.0164480209350586,
+            "low_drop": 0.2808704376220703,
+            "random_drop": 0.6843645095825188,
+            "supported": true
+        },
+        {
+            "image": "bird.jpg",
+            "predicted_class": "jay",
+            "confidence": 92.4299418926239,
+            "method": "gradcam",
+            "layer": -2,
+            "method_name": "Grad-CAM Block 11",
+            "high_drop": 0.9152183532714844,
+            "low_drop": 0.577540397644043,
+            "random_drop": 0.6843645095825188,
+            "supported": true
+        },
+        {
+            "image": "bird.jpg",
+            "predicted_class": "jay",
+            "confidence": 92.4299418926239,
+            "method": "gradxact",
+            "layer": -1,
+            "method_name": "Gradient x Activation Block 12",
+            "high_drop": 0.8400535583496094,
+            "low_drop": 0.39704132080078125,
+            "random_drop": 0.6843645095825188,
+            "supported": true
+        },
+        {
+            "image": "bird.jpg",
+            "predicted_class": "jay",
+            "confidence": 92.4299418926239,
+            "method": "gradxact",
+            "layer": -2,
+            "method_name": "Gradient x Activation Block 11",
+            "high_drop": 0.9248981475830078,
+            "low_drop": 0.689056396484375,
+            "random_drop": 0.6843645095825188,
+            "supported": true
+        },
+        {
+            "image": "car.jpg",
+            "predicted_class": "beach wagon",
+            "confidence": 66.22123718261719,
+            "method": "gradcam",
+            "layer": -1,
+            "method_name": "Grad-CAM Block 12",
+            "high_drop": 1.2059054374694824,
+            "low_drop": 0.2296915054321289,
+            "random_drop": 1.1764435768127441,
+            "supported": true
+        },
+        {
+            "image": "car.jpg",
+            "predicted_class": "beach wagon",
+            "confidence": 66.22123718261719,
+            "method": "gradcam",
+            "layer": -2,
+            "method_name": "Grad-CAM Block 11",
+            "high_drop": 4.015007972717285,
+            "low_drop": 0.928924560546875,
+            "random_drop": 1.1764435768127441,
+            "supported": true
+        },
+        {
+            "image": "car.jpg",
+            "predicted_class": "beach wagon",
+            "confidence": 66.22123718261719,
+            "method": "gradxact",
+            "layer": -1,
+            "method_name": "Gradient x Activation Block 12",
+            "high_drop": 2.056001663208008,
+            "low_drop": 2.7631630897521973,
+            "random_drop": 1.1764435768127441,
+            "supported": false
+        },
+        {
+            "image": "car.jpg",
+            "predicted_class": "beach wagon",
+            "confidence": 66.22123718261719,
+            "method": "gradxact",
+            "layer": -2,
+            "method_name": "Gradient x Activation Block 11",
+            "high_drop": 2.520601272583008,
+            "low_drop": 1.5982189178466797,
+            "random_drop": 1.1764435768127441,
+            "supported": true
+        },
+        {
+            "image": "cat.jpg",
+            "predicted_class": "tabby",
+            "confidence": 40.83792567253113,
+            "method": "gradcam",
+            "layer": -1,
+            "method_name": "Grad-CAM Block 12",
+            "high_drop": 1.612746238708496,
+            "low_drop": -0.022093772888183594,
+            "random_drop": 0.5173608779907228,
+            "supported": true
+        },
+        {
+            "image": "cat.jpg",
+            "predicted_class": "tabby",
+            "confidence": 40.83792567253113,
+            "method": "gradcam",
+            "layer": -2,
+            "method_name": "Grad-CAM Block 11",
+            "high_drop": 0.6547012329101562,
+            "low_drop": 2.039083480834961,
+            "random_drop": 0.5173608779907228,
+            "supported": false
+        },
+        {
+            "image": "cat.jpg",
+            "predicted_class": "tabby",
+            "confidence": 40.83792567253113,
+            "method": "gradxact",
+            "layer": -1,
+            "method_name": "Gradient x Activation Block 12",
+            "high_drop": 1.3730449676513672,
+            "low_drop": 0.4006495475769043,
+            "random_drop": 0.5173608779907228,
+            "supported": true
+        },
+        {
+            "image": "cat.jpg",
+            "predicted_class": "tabby",
+            "confidence": 40.83792567253113,
+            "method": "gradxact",
+            "layer": -2,
+            "method_name": "Gradient x Activation Block 11",
+            "high_drop": 0.49910449981689453,
+            "low_drop": -0.10182380676269531,
+            "random_drop": 0.5173608779907228,
+            "supported": false
+        },
+        {
+            "image": "input.jpg",
+            "predicted_class": "German shepherd",
+            "confidence": 90.97127914428711,
+            "method": "gradcam",
+            "layer": -1,
+            "method_name": "Grad-CAM Block 12",
+            "high_drop": -0.030939102172851562,
+            "low_drop": 1.1584300994873047,
+            "random_drop": 0.48299121856689453,
+            "supported": false
+        },
+        {
+            "image": "input.jpg",
+            "predicted_class": "German shepherd",
+            "confidence": 90.97127914428711,
+            "method": "gradcam",
+            "layer": -2,
+            "method_name": "Grad-CAM Block 11",
+            "high_drop": 1.3136940002441406,
+            "low_drop": -0.016341209411621094,
+            "random_drop": 0.48299121856689453,
+            "supported": true
+        },
+        {
+            "image": "input.jpg",
+            "predicted_class": "German shepherd",
+            "confidence": 90.97127914428711,
+            "method": "gradxact",
+            "layer": -1,
+            "method_name": "Gradient x Activation Block 12",
+            "high_drop": 1.0552749633789062,
+            "low_drop": -0.04589366912841797,
+            "random_drop": 0.48299121856689453,
+            "supported": true
+        },
+        {
+            "image": "input.jpg",
+            "predicted_class": "German shepherd",
+            "confidence": 90.97127914428711,
+            "method": "gradxact",
+            "layer": -2,
+            "method_name": "Gradient x Activation Block 11",
+            "high_drop": 2.193230628967285,
+            "low_drop": 0.6856880187988281,
+            "random_drop": 0.48299121856689453,
+            "supported": true
+        }
+    ],
+    "method_summary": [
+        {
+            "method": "Grad-CAM Block 12",
+            "images_tested": 4,
+            "supported_count": 3,
+            "support_rate": 75.0,
+            "average_high_drop": 0.9510401487350464,
+            "average_low_drop": 0.4117245674133301,
+            "average_random_drop": 0.7152900457382201
+        },
+        {
+            "method": "Grad-CAM Block 11",
+            "images_tested": 4,
+            "supported_count": 3,
+            "support_rate": 75.0,
+            "average_high_drop": 1.7246553897857666,
+            "average_low_drop": 0.8823018074035645,
+            "average_random_drop": 0.7152900457382201
+        },
+        {
+            "method": "Gradient x Activation Block 12",
+            "images_tested": 4,
+            "supported_count": 3,
+            "support_rate": 75.0,
+            "average_high_drop": 1.3310937881469727,
+            "average_low_drop": 0.8787400722503662,
+            "average_random_drop": 0.7152900457382201
+        },
+        {
+            "method": "Gradient x Activation Block 11",
+            "images_tested": 4,
+            "supported_count": 3,
+            "support_rate": 75.0,
+            "average_high_drop": 1.5344586372375488,
+            "average_low_drop": 0.7177848815917969,
+            "average_random_drop": 0.7152900457382201
+        }
+    ]
+}
